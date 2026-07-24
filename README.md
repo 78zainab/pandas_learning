@@ -55,17 +55,33 @@ The notebooks are organized as I learned each topic, with notes, practice exerci
 - Small exercises to reinforce Pandas concepts
 
 ### 📊 Pandas Plotting & Matplotlib
-Learning through practical challenges, including:
 
-- Pandas plotting basics
+Learning through practical challenges, comparing Pandas plotting with pure Matplotlib.
+
+#### Challenge 1: Pandas vs Matplotlib
+- Creating the same charts using Pandas and Matplotlib
 - Understanding where Pandas plotting becomes limiting
-- Extending Pandas plots using Matplotlib
-- Grouped bar charts
-- Writing values above bars
-- Working with `plt.text()` and `ax.text()`
+- Learning when Matplotlib is required for customization
+
+#### Challenge 2: Bar Chart Customization
+- Creating grouped bar charts
+- Manually positioning grouped bars in Matplotlib
+- Writing values above each bar
+- Using `plt.text()` and `ax.text()`
 - Understanding `ax`, `ax.patches`, and bar properties
-- Creating multiple charts in a single figure using subplots
-- Comparing Pandas plotting with pure Matplotlib
+
+#### Challenge 3: Multiple Charts in One Figure
+- Creating side-by-side charts using subplots
+- Comparing the Pandas and Matplotlib approaches
+- Understanding figure and subplot layouts
+
+#### Challenge 4: *(In Progress)*
+- Customizing axes, ticks, labels, and formatting
+- Exploring additional Matplotlib customization options
+
+#### Challenge 5: *(Planned)*
+- Advanced visualization exercises
+- Applying learned techniques to real datasets
 
 ---
 
