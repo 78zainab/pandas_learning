@@ -79,10 +79,6 @@ Learning through practical challenges, comparing Pandas plotting with pure Matpl
 - Customizing axes, ticks, labels, and formatting
 - Exploring additional Matplotlib customization options
 
-#### Challenge 5: *(Planned)*
-- Advanced visualization exercises
-- Applying learned techniques to real datasets
-
 ---
 
 ## Technologies Used
